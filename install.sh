@@ -1,11 +1,11 @@
 #!/bin/bash
-# XANINHA — instalação das 48 skills da Xana em qualquer agente
+# XANINHA — instalação das 540 skills da Xana em qualquer agente
 
 set -e
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 TARGET="$HOME/.agents/skills"
 
-echo "🕷️  XANINHA — instalando 48 skills..."
+echo "🕷️  XANINHA — instalando 540 skills..."
 mkdir -p "$TARGET"
 
 count=0
