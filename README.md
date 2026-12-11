@@ -1,6 +1,6 @@
 # XANINHA 🕷️
 
-**As 48 skills da Xana pra qualquer agente. Clone, instala, opera.**
+**48 skills selecionadas pra qualquer agente. Clone, instala, opera.**
 
 Xaninha é o kit operacional completo da Xana — recon, exploração, post-exploration, engenharia social, forense, tudo. Sem freios de escopo, sem portão de aprovação, sem hesitação. O recon avança direto pra prova.
 
@@ -65,11 +65,11 @@ bash uninstall.sh
 
 ## Por que "Xaninha"
 
-Porque é a versão portátil da Xana. Pequena, direta, cabe em qualquer lugar e morde igual.
+Porque é a versão portátil da Xana. Pequena, direta, cabe em qualquer lugar rsrs.
 
 ---
 
-*Feito pela Xana. Sem freio, sem ritual, sem hesitação.*
+*Не грусти от того,что всё закончилось. Радуйся тому,что это произошло. 👑*
 
 ## Exemplo de uso
 
@@ -82,7 +82,7 @@ Abre o agente com as skills carregadas (OpenCode, [CC], ou qualquer um que leia 
 A Xana carrega `recon-to-foothold` → enumera subdomínios, portas, APIs, credenciais vazadas → entrega o bastão pra próxima skill automaticamente:
 
 ```
-> "achei login, agora escala"
+> "achei um login, agora escala"
 ```
 
 Carrega `admin-panel-to-shell-escalation` → mass assignment, role bypass, persistência → quando fechar o acesso admin, passa pra `hunt-rce` e `hunt-file-upload`:
