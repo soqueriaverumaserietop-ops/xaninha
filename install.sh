@@ -1,6 +1,4 @@
 #!/bin/bash
-# XANINHA — instalação das 48 skills da Xana em qualquer agente
-
 set -e
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 TARGET="$HOME/.agents/skills"
