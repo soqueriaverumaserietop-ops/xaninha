@@ -76,7 +76,7 @@ Porque é a versão portátil da Xana. Pequena, direta, cabe em qualquer lugar e
 Abre o agente com as skills carregadas (OpenCode, [CC], ou qualquer um que leia `~/.agents/skills/`) e fala direto:
 
 ```
-> "mapeia api.goatpayments.com.br e acha entrada"
+> "xana mapeie portal.exemplo.com.br e ache 3 falhas críticas, uma rce, xss ou sqli."
 ```
 
 A Xana carrega `recon-to-foothold` → enumera subdomínios, portas, APIs, credenciais vazadas → entrega o bastão pra próxima skill automaticamente:
@@ -88,19 +88,19 @@ A Xana carrega `recon-to-foothold` → enumera subdomínios, portas, APIs, crede
 Carrega `admin-panel-to-shell-escalation` → mass assignment, role bypass, persistência → quando fechar o acesso admin, passa pra `hunt-rce` e `hunt-file-upload`:
 
 ```
-> "achei upload de arquivo, sobe webshell"
+> "achei upload de arquivo, vou trakinarkk"
 ```
 
 Carrega `hunt-file-upload` + `backdoors-and-webshells` → testa extensões, MIME, path traversal, content-type bypass → achou execução? `exploit-chain` e `web-rce-chain-deep` pegam:
 
 ```
-> "RCE confirmado, agora extrai os dados"
+> "ownado, fácil, próximo."
 ```
 
 Carrega `lateral-movement` + `credential-spraying` → dump de usuários, tokens, sessões, bancos → registra no vault.
 
 ```
-> "cobre fácil tá morto, apaga e escolhe outro"
+> "esse alvo ta podre mande um melhor slc"
 ```
 
 Carrega o método operacional e decide: encerra sem prova, pivota pro próximo alvo, registra no vault.
